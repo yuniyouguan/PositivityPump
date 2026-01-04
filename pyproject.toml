@@ -1,0 +1,10 @@
+[project]
+name = "positivitypump"
+version = "0.1.0"
+description = "心情打气机 - 在屏幕上随机位置显示激励语的应用程序"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+positivitypump = "main:main"
